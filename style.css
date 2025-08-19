@@ -1,6 +1,7 @@
+
 /* Genel stil */
 body {
-  font-family: Arial, sans-serif;
+  font-family: 'Arial', sans-serif;
   margin: 0;
   padding: 0;
   line-height: 1.6;
@@ -17,22 +18,20 @@ header.hero {
               url('hero-bg-4k.jpg') no-repeat center center/cover;
 }
 
-/* Media query: büyük ekranlar için ayarlar */
 @media (min-width: 1920px) {
   header.hero {
-    padding: 150px 20px; /* Hero yüksekliği büyük ekranlarda arttırıldı */
+    padding: 150px 20px;
   }
 
   header.hero h1 {
-    font-size: 4rem; /* Başlık büyük ekranlarda büyüsün */
+    font-size: 4rem;
   }
 
   header.hero .logo {
-    width: 200px; /* Logo biraz daha büyük */
+    width: 200px;
   }
 }
 
-/* Hero logo ve başlık */
 header.hero .logo {
   width: 150px;
   margin-bottom: 20px;
@@ -56,7 +55,7 @@ header.hero .btn {
 }
 
 header.hero .btn:hover {
-  background: #e03e00; /* Hover efekti */
+  background: #e03e00;
 }
 
 /* About Section */
@@ -70,15 +69,18 @@ section.about {
   position: fixed;
   bottom: 20px;
   right: 20px;
-  width: 280px;
+  width: 300px;
   background: #fff;
   border-radius: 10px;
   padding: 15px;
   box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+  font-size: 14px;
+  z-index: 1000;
 }
 
 #chat-widget h3 {
   margin-top: 0;
+  text-align: center;
 }
 
 #chat-widget input, 
@@ -86,5 +88,45 @@ section.about {
   width: 100%;
   margin-top: 5px;
   padding: 8px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
 }
 
+#chat-history {
+  max-height: 250px;
+  overflow-y: auto;
+  margin-bottom: 10px;
+  padding: 5px;
+  border: 1px solid #eee;
+  border-radius: 5px;
+  background: #fafafa;
+}
+
+.chat-message {
+  padding: 8px 10px;
+  margin: 5px 0;
+  border-radius: 15px;
+  max-width: 80%;
+  word-wrap: break-word;
+}
+
+.chat-message.user {
+  background: #ff4c00;
+  color: #fff;
+  align-self: flex-end;
+  margin-left: auto;
+}
+
+.chat-message.ai {
+  background: #e0e0e0;
+  color: #333;
+  align-self: flex-start;
+  margin-right: auto;
+}
+
+#chat-widget small {
+  display: block;
+  margin-top: 5px;
+  font-size: 11px;
+  color: #777;
+}

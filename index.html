@@ -20,7 +20,7 @@
     <p id="about-text"></p>
   </section>
 
-  <!-- AI Chat Placeholder -->
+  <!-- AI Chat Widget -->
   <div id="chat-widget">
     <h3>VIREON Assistant</h3>
     <p>Ask questions about history, science, technology, culture, entertainment, and travel!</p>
@@ -29,6 +29,7 @@
     <small>AI integration coming soon</small>
   </div>
 
+  <!-- Multi-language About Section -->
   <script>
     const texts = {
       en: "VIREON is a global knowledge platform covering science, history, technology, culture, entertainment, travel, and more. Explore insightful content from all over the world.",
@@ -46,5 +47,8 @@
     const userLang = (navigator.language || navigator.userLanguage).slice(0,2);
     document.getElementById('about-text').innerText = texts[userLang] || texts.en;
   </script>
+
+  <!-- AI Chat Integration -->
+  <script src="chat.js"></script>
 </body>
 </html>

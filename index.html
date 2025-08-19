@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VIREON</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Hero Section -->
+  <header class="hero">
+    <img src="logo.png" alt="VIREON Logo" class="logo">
+    <h1>Explore Everything. Speak to All.</h1>
+    <a href="https://www.youtube.com/channel/UCnAWdk6LIQyB9w1VDc35Kbw" target="_blank" class="btn">Visit YouTube Channel</a>
+  </header>
+
+  <!-- About Section -->
+  <section class="about">
+    <h2>About VIREON</h2>
+    <p id="about-text"></p>
+  </section>
+
+  <!-- AI Chat Placeholder -->
+  <div id="chat-widget">
+    <h3>VIREON Assistant</h3>
+    <p>Ask questions about history, science, technology, culture, entertainment, and travel!</p>
+    <input type="text" placeholder="Type your question..." disabled>
+    <button disabled>Send</button>
+    <small>AI integration coming soon</small>
+  </div>
+
+  <script>
+    const texts = {
+      en: "VIREON is a global knowledge platform covering science, history, technology, culture, entertainment, travel, and more. Explore insightful content from all over the world.",
+      tr: "VIREON, bilim, tarih, teknoloji, kültür, eğlence, seyahat ve daha fazlasını kapsayan küresel bir bilgi platformudur. Dünyanın her yerinden anlamlı içerikleri keşfedin.",
+      zh: "VIREON 是一个涵盖科学、历史、技术、文化、娱乐、旅行等的全球知识平台。探索来自世界各地的深度内容。",
+      es: "VIREON es una plataforma global de conocimiento que abarca ciencia, historia, tecnología, cultura, entretenimiento, viajes y más. Explora contenido perspicaz de todo el mundo.",
+      hi: "VIREON विज्ञान, इतिहास, प्रौद्योगिकी, संस्कृति, मनोरंजन, यात्रा और अधिक को कवर करने वाला एक वैश्विक ज्ञान मंच है। दुनिया भर की सूचनात्मक सामग्री का अन्वेषण करें।",
+      ar: "VIREON هي منصة معرفة عالمية تغطي العلوم والتاريخ والتكنولوجيا والثقافة والترفيه والسفر والمزيد. استكشف محتوى مفيد من جميع أنحاء العالم.",
+      fr: "VIREON est une plateforme de connaissances mondiale couvrant la science, l'histoire, la technologie, la culture, le divertissement, les voyages et plus encore. Explorez un contenu perspicace du monde entier.",
+      ru: "VIREON — это глобальная платформа знаний, охватывающая науку, историю, технологии, культуру, развлечения, путешествия и многое другое. Изучайте содержательное содержание со всего мира.",
+      pt: "VIREON é uma plataforma global de conhecimento que abrange ciência, história, tecnologia, cultura, entretenimento, viagens e muito mais. Explore conteúdo perspicaz de todo o mundo.",
+      ja: "VIREONは、科学、歴史、技術、文化、エンターテインメント、旅行などをカバーするグローバルな知識プラットフォームです。世界中の洞察に満ちたコンテンツを探求してください。"
+    };
+
+    const userLang = (navigator.language || navigator.userLanguage).slice(0,2);
+    document.getElementById('about-text').innerText = texts[userLang] || texts.en;
+  </script>
+</body>
+</html>

@@ -1,0 +1,100 @@
+[
+  {
+    "id": 1,
+    "title": "Mete Han / Oğuz Kağan",
+    "category": "Turkish History",
+    "summary": "Asya Hun İmparatorluğu'nun kurucusu Mete Han, Türk tarihi ve askeri organizasyon açısından kritik bir figürdür.",
+    "details": {
+      "birth": "M.Ö 234, Doğum yeri tam bilinmiyor",
+      "death": "M.Ö 174",
+      "reign": "M.Ö 209 - M.Ö 174",
+      "achievements": [
+        "Asya Hun İmparatorluğu'nu kurdu",
+        "Çavuş oku ve askeri disiplin ile modern orduların temeli",
+        "Donghu ve Yüeçi kavimlerini mağlup ederek toprak genişletti",
+        "Han Hanedanı ile stratejik anlaşmalar yaptı"
+      ],
+      "legacy": "Türk Kara Kuvvetleri ve orduda rütbe sisteminin temelleri atıldı"
+    },
+    "keywords": ["Hunlar", "Türk Tarihi", "Asya Hun İmparatorluğu", "Oğuz Kağan"],
+    "tags": ["military", "empire", "founder", "legendary"],
+    "related_entries": [2],
+    "sources": [
+      "Baykara, Tuncer; Türk, Türklük Ve Türkler; IQ Kültür-Sanat-Yayıncılık, 2006",
+      "Cahun, Leon; Asya Tarihine Giriş, Seç Yayım Dağıtım, 2006"
+    ]
+  },
+  {
+    "id": 2,
+    "title": "Büyük Britanya ve İngiltere Tarihi",
+    "category": "European History",
+    "summary": "İngiltere ve Britanya tarihinin binlerce yıllık süreci, Alfred Büyük, Æthelstan, Norman fetihleri ve Birleşik Krallık’ın oluşumu ile şekillenmiştir.",
+    "details": {
+      "early_history": [
+        "Alfred Büyük (871-899): Wessex kralı, Vikinglere karşı başarılı strateji ve Anglosakson birliğinin temeli",
+        "Æthelstan (927): Farklı yönetimleri birleştirerek İngiltere Krallığı'nı kurdu",
+        "I. William (Fatih William, 1066): Norman Fethi ile İngiltere tacını ele geçirdi"
+      ],
+      "medieval_period": [
+        "1284 Galler Tüzüğü: Galler’in İngiltere’ye katılması",
+        "I. Elizabeth (1558-1603): Tahtın İskoç VI. James’e geçişi",
+        "Taçların Birleşmesi (1603): İngiltere ve İskoçya'nın birleşik hükümdarlığı"
+      ],
+      "modern_period": [
+        "1642 İngiliz İç Savaşı: Kral-Parlamento çatışması, Oliver Cromwell’in yönetimi",
+        "1707 Birlik Yasaları: Büyük Britanya Krallığı'nın kurulması",
+        "1801 İrlanda entegrasyonu: Birleşik Krallık ve İrlanda",
+        "Sanayi Devrimi ve denizaşırı sömürgelerle Britanya İmparatorluğu'nun yükselişi"
+      ],
+      "current_status": "İngiltere, İskoçya, Galler ve Kuzey İrlanda yarı-federal sistemle yönetiliyor"
+    },
+    "keywords": ["Britanya", "İngiltere", "Krallık", "Norman Fethi", "Cromwell", "Union"],
+    "tags": ["political", "historical", "empire", "union"],
+    "related_entries": [1, 3],
+    "sources": []
+  },
+  {
+    "id": 3,
+    "title": "Adolf Hitler ve Nazi Almanyası",
+    "category": "20th Century History / War & Conflict",
+    "summary": "Hitler'in doğumu, Nazi Almanyası'nın yükselişi, II. Dünya Savaşı ve Holokost ile sonuçlanan süreç.",
+    "details": {
+      "early_life": [
+        "1889 Braunau am Inn, Avusturya doğumu",
+        "1913 Münih’e taşınma, 1914 I. Dünya Savaşı katılımı",
+        "1918 Ypres hardal gazı saldırısı ve savaşın etkileri"
+      ],
+      "rise_to_power": [
+        "1919 Alman İşçi Partisi (DAP) katılımı",
+        "1923 Birahane Darbesi ve hapis dönemi",
+        "1925-1926 Mein Kampf yazımı",
+        "1925 SS’in kurulması"
+      ],
+      "nazi_rule": [
+        "1933 Şansölye olarak iktidara gelme",
+        "Ermächtigungsgesetz ile diktatörlük kurulması",
+        "1934 Kanlı Temizlik ve SA liderlerinin öldürülmesi",
+        "1936 Berlin Olimpiyatları propaganda amaçlı kullanımı",
+        "1938 Münih Konferansı: Sudetenland anlaşması"
+      ],
+      "ww2_events": [
+        "1939 Polonya işgali ile II. Dünya Savaşı başladı",
+        "1941 Barbarossa Operasyonu: Sovyetler Birliği işgali",
+        "1941 Pearl Harbor sonrası ABD’nin savaşa girişi",
+        "1942-1943 Stalingrad dönüm noktası",
+        "1944 Normandiya Çıkarması",
+        "20 Temmuz 1944 suikast girişimi",
+        "30 Nisan 1945 Berlin’de intihar"
+      ],
+      "war_crimes": [
+        "Ötenazi programı",
+        "Holokost ve sistematik Yahudi katliamları",
+        "Çek halkına misilleme, Lidice ve Lezaky kasabalarının yok edilmesi"
+      ]
+    },
+    "keywords": ["Hitler", "Nazi Almanyası", "II. Dünya Savaşı", "Holokost", "genocide"],
+    "tags": ["dictator", "war", "crimes", "European history", "totalitarianism"],
+    "related_entries": [2],
+    "sources": ["USHMM Collection, Abraham and Ruth Goldfarb Family Acquisition Fund"]
+  }
+]
